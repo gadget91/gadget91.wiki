@@ -1,0 +1,1 @@
+Mechanical engineering paved the way for my digital journey. Wondering "[Engineering computer science m](https://gadget91.in/engineering-me-kitne-subject-hote-hai/)"? Discover the broad array of subjects in this growing field.Learn "Engineering computer science m" with a focus on how engineering knowledge aligns with the world of digital technology.
